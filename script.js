@@ -54,11 +54,11 @@ window.addEventListener('scroll', () => {
 
 // ===== TYPEWRITER =====
 const words = [
-  'Scalable REST APIs & Backend Architecture.',
-  'Distributed Streaming & ETL Systems.',
-  'Applied Deep Learning & Computer Vision.',
-  'Full Stack Web Applications.',
+  'RAG Pipelines & Knowledge Graphs.',
   'Generative AI & Intelligent Agents.',
+  'Applied Deep Learning & Computer Vision.',
+  'Distributed Streaming & ETL Systems.',
+  'Scalable REST APIs & Full Stack Apps.',
 ];
 let wordIndex = 0;
 let charIndex = 0;
