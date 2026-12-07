@@ -590,12 +590,18 @@ img { max-width: 100%; }
 /* ===========================
    EDUCATION
 =========================== */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
 .edu-card {
   display: flex;
   gap: 28px;
-  padding: 36px;
-  max-width: 900px;
-  margin: 0 auto;
+  padding: 32px 36px;
+  width: 100%;
 }
 .edu-icon { font-size: 2.8rem; flex-shrink: 0; }
 .edu-content { flex: 1; }
@@ -607,6 +613,7 @@ img { max-width: 100%; }
   gap: 12px;
   margin-bottom: 16px;
 }
+.edu-header:last-child { margin-bottom: 0; }
 .edu-header h3 { font-size: 1.35rem; font-weight: 700; color: var(--text); }
 .edu-degree { display: block; font-size: 1rem; color: var(--primary-light); font-weight: 500; margin-top: 4px; }
 .edu-location { display: block; font-size: 0.85rem; color: var(--text-muted); margin-top: 4px; }
